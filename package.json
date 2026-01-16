@@ -1,0 +1,8 @@
+{
+  "name": "rolldown-treeshake-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r run build && pnpm -C app run build"
+  }
+}

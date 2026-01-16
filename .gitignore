@@ -1,0 +1,47 @@
+# Node / Monorepo basics
+node_modules/
+.pnpm-store/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist
+/build/
+/out/
+.esbuild/
+
+# Caches
+node_modules/.cache/
+.eslintcache
+.stylelintcache
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Package manager lockfiles (using pnpm)
+package-lock.json
+yarn.lock
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Misc tooling
+.turbo/

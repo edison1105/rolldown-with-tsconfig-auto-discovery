@@ -1,0 +1,15 @@
+{
+  "name": "@test/app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c rolldown.config.js"
+  },
+  "devDependencies": {
+    "rolldown": "1.0.0-beta.60"
+  },
+  "dependencies": {
+    "@test/shared": "workspace:*"
+  }
+}

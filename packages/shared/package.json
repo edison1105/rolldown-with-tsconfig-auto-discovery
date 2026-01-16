@@ -1,0 +1,21 @@
+{
+  "name": "@test/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "module": "dist/shared.esm-bundler.js",
+  "exports": {
+    ".": {
+      "module": "./dist/shared.esm-bundler.js",
+      "import": "./dist/shared.esm-bundler.js",
+      "default": "./src/index.ts"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "rolldown -c rolldown.config.js"
+  },
+  "devDependencies": {
+    "rolldown": "1.0.0-beta.60"
+  }
+}
